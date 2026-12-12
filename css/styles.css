@@ -1519,13 +1519,14 @@ button {
 }
 
 @media (min-width: 820px) {
-  .stack-items-grid {
+  .stack-group-primary .stack-items-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
 @media (min-width: 1080px) {
-  .stack-group-card:not(.stack-group-primary) .stack-items-grid {
+  .stack-items-grid,
+  .stack-group-primary .stack-items-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
@@ -1768,6 +1769,21 @@ button {
 }
 
 /* Formación y certificaciones */
+.formacion-col-heading {
+  font-family: var(--font-barcelona);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-sand);
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.formacion-col-heading i {
+  color: var(--color-gold);
+}
+
 .education-card {
   background: var(--color-navy-surface);
   border: 1px solid var(--color-teal-border);
@@ -2319,10 +2335,6 @@ button {
   min-height: 40px;
 }
 
-.contact-profile-links .btn-primary {
-  grid-column: 1 / -1;
-}
-
 @media (min-width: 560px) {
   .contact-profile-links {
     display: flex;
@@ -2336,6 +2348,13 @@ button {
   .contact-profile-links .btn {
     width: auto;
   }
+}
+
+.contact-location {
+  font-family: var(--font-mono);
+  font-size: 0.775rem;
+  color: var(--color-sand-muted);
+  margin-top: 1.5rem;
 }
 
 /* Footer */
